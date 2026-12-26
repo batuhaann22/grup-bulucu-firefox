@@ -33,6 +33,10 @@
         {
           "version": "1.6.0",
           "update_link": "https://batuhaann22.github.io/grup-bulucu-firefox/grup-bulucu-firefox-1.6.0.xpi"
+        },
+        {
+          "version": "1.6.5",
+          "update_link": "https://batuhaann22.github.io/grup-bulucu-firefox/grup-bulucu-firefox-1.6.5.xpi"
         }
       ]
     }
